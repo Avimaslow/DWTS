@@ -1,4 +1,4 @@
-# 🩰 Dancing with the Stars – Judge Scoring Analysis (Seasons 31–34)
+#  Dancing with the Stars – Judge Scoring Analysis (Seasons 31–34)
 
 **Author:** Avi Maslow  
 **Project Type:** Data Analysis | Visualization | Regression Modeling  
@@ -65,5 +65,47 @@ Illustrates how much stricter or more generous she is compared to model predicti
 
 ---
 
-## 📂 Repository Structure
+
+---
+
+##  View the Project
+
+- 📘 **Read Notebook:** [DWTS.ipynb on GitHub](https://github.com/<your-username>/<repo-name>/blob/main/DWTS.ipynb)
+- ▶ **Run in Colab:**  
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<repo-name>/blob/main/DWTS.ipynb)
+- 🌐 **Live Report (HTML):** [View on Website](https://<your-domain>/projects/dwts-analysis/DWTS.html)
+
+---
+
+##  Interpretation Summary
+
+> The analysis reveals that *Dancing with the Stars* judges maintain remarkable scoring consistency.  
+> Carrie Ann Inaba acts as the technical stabilizer, Derek Hough mirrors balanced scoring, and Bruno Tonioli introduces expressive variance—adding creative flair without disrupting fairness.  
+> Season 34, though slightly more generous, reinforces rather than disrupts long-term judging equilibrium.
+
+---
+
+##  Tech Stack
+
+| Category | Tools |
+|-----------|-------|
+| **Environment** | Google Colab, Python 3 |
+| **Data Handling** | Pandas, NumPy |
+| **Visualization** | Matplotlib, Seaborn |
+| **Statistical Modeling** | StatsModels (OLS Regression) |
+| **Version Control** | GitHub |
+| **Source Data** | [Google Sheets DWTS Scores](https://docs.google.com/spreadsheets/d/1FatNbmrQ8G0ZjvAz-90Cl27ONL0uQAR55xyuGqFgKuo/edit?usp=sharing) |
+
+---
+
+## 💡 Future Improvements
+
+- Add data for all future Season 34 episodes once the finale airs.  
+- Integrate guest judges and dance-style variables (e.g., Rumba vs Tango).  
+- Deploy an interactive dashboard (Plotly Dash / Streamlit) to visualize live season trends.  
+
+---
+
+
+
 
